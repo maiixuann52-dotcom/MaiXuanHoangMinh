@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo Tường 12.1</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Cinzel&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Montserrat", sans-serif;
+            background: #FCECBC;
+            color: #7A3E00;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #F77F00;
+            padding: 15px 30px;
+            color: white;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .active {
+            text-decoration: underline;
+        }
+
+        section {
+            display: none;
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        #home {
+            display: block;
+        }
+
+        header {
+            background-image: url("https://i.pinimg.com/1200x/0b/91/f2/0b91f2f4370cf26f23e44efe7136195c.jpg");
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 100px 30px;
+            color: white;
+            position: relative;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(252, 200, 100, 0.45);
+        }
+
+        header h1 {
+            position: relative;
+            z-index: 1;
+            font-family: "Cinzel", serif;
+            color: #47031B;
+            font-size: 60px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr 1fr;
+            gap: 20px;
+        }
+
+        .box {
+            background: #FFF6D8;
+            padding: 20px;
+            border-radius: 10px;
+            line-height: 1.7;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+        }
+
+        .featured {
+            background: #FFE8A3;
+            border: 3px solid #F77F00;
+        }
+
+        .bottom {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        footer {
+            background: #FFA54F;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bottom {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>12.1</h2>
+    <ul>
+        <li><a onclick="showSection('home', this)" class="active">Trang chủ</a></li>
+        <li><a onclick="showSection('school', this)">Trường</a></li>
+        <li><a onclick="showSection('class', this)">Lớp 12.1</a></li>
+        <li><a onclick="showSection('memory', this)">Kỷ niệm</a></li>
+        <li><a onclick="showSection('phancong', this)">Bảng phân công</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <header>
+        <h1>TRƯỜNG THPT TÂN HIỆP</h1>
+    </header>
+</section>
+
+<section id="school">
+    <div class="box">
+        <h3>🏫 Trường THPT Tân Hiệp</h3>
+        <p>Trường Trung Học Phổ thông Tân Hiệp trước đây có tên là trường Trung Học Bến Tranh, được thành lập vào ngày 1 tháng 8 năm 1961 tại điểm tạm là trường Tiểu học cộng đồng Tân Hiệp phía tay trái đường từ QL1 vào chùa Linh Phong. Năm 1963 trường được dời về trường mới xây phía bên tay phải đường vào chùa Linh Phong. Tháng 6 năm 1975 trường được đổi tên thành thường Cấp 2&3 Tân Hiệp. Tháng 9 năm 1976 trường được đổi tên thành trường Cấp 3 Tân Hiệp. Tháng 9 năm 1993, trường được dời sang cơ sở mới tại Vườn Dừa, để cơ sở lại cho trường Bán Công Châu Thành, sau này được đổi tên thành trường Nam Kỳ Khởi nghĩa.</p>
+        <img src="https://scontent.fsgn23-1.fna.fbcdn.net/v/t39.30808-6/660297055_831854119949713_4559993062502767934_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFQa6KD1HjAeEg-8sE4bwJKuhsOFA5l0gC6Gw4UDmXSAMqe90v3NC3_7kAAE2nHk1lqP0n5Gz7KdquCoAjXqkOm&_nc_ohc=YqFqlGdvHFYQ7kNvwEpiV4l&_nc_oc=AdqunX3RtPKcZKBJvwDgjjpUcezQwnIyfr2BZutcjoERJV2oPP_M9umrpGz1skd2h1m5s7H3Rq4hXANe770TBZ9s&_nc_zt=23&_nc_ht=scontent.fsgn23-1.fna&_nc_gid=l0DA-1nXP4HKEgnPOEv5BA&_nc_ss=7a3a8&oh=00_Af21vEfHB560WjUB6qLW93aUu0gPgGCqFabjJCjnpsmbQw&oe=69D3FCFB" width="300px" height="170px">
+        <p>Sau này trường được dời về Sân Bắn thuộc ấp Thân Đức, xã Thân Cửu Nghĩa.</p>
+    </div>
+</section>
+
+<section id="class">
+    <div class="box featured">
+        <h2>LỚP 12.1</h2>
+        <p>Lớp 12.1 là một tập thể đoàn kết, năng động và luôn không ngừng nỗ lực trong học tập cũng như các phong trào của nhà trường.</p>
+        <img src="https://scontent.fsgn23-1.fna.fbcdn.net/v/t39.30808-6/659047547_831854313283027_6607557789297221005_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHpAAQEUnDBk3xF8fHOLDTkuipVYgF6xP-6KlViAXrE_25_V-EXzIwsMqGkb0hj8U6LP-cYm6RR2pBs4g_bJRMI&_nc_ohc=ohyVhSzY1m4Q7kNvwF0SEfU&_nc_oc=Adqp5Nu_uUpylytKvJ6L7I5n69SUSA20DjGB3-8Ai217uDSicPJQ7WOiMD1TN5whKlJ0AAPegl6f-DzhrHRgfrTb&_nc_zt=23&_nc_ht=scontent.fsgn23-1.fna&_nc_gid=8aDUOTqBpHszAAOhqU_MsA&_nc_ss=7a3a8&oh=00_Af0nXwnXe1P2FQz1-O7jiagE4YSqyKCb5JXa-ZZhfghwiQ&oe=69D40683" width="450px" height="200px">
+        <p> Đồng hành cùng lớp là cô giáo chủ nhiệm Lý Như Anh – giáo viên dạy Hóa tận tâm, luôn quan tâm và sát sao với học sinh. Ban cán sự lớp gồm lớp trưởng Nguyễn Đức Tính gương mẫu, trách nhiệm; lớp phó học tập Đào Vĩnh Khang chăm chỉ, nghiêm túc; và bí thư Võ Ngọc Hân năng nổ, nhiệt huyết trong các hoạt động Đoàn.</p>
+        <img src="https://scontent.fsgn23-1.fna.fbcdn.net/v/t39.30808-6/660094074_831854373283021_5788922942751617140_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHPJMwD3mttfuM2I5KwpXpqE8B-Q2PbQEYTwH5DY9tARqiHg1-SWwH2jvuokrCqck3c85QMXEtz-8GbxgRgKrSo&_nc_ohc=eCmA1ybarTQQ7kNvwFkYSb7&_nc_oc=Ado88bcue0Zo1TDi7M8Vwp_uXZ0GllzhUdkn7B7BhdJbHwpGC0lH7nygzewpnkCwjJERFqgmt7sl_6sInjuKL2P4&_nc_zt=23&_nc_ht=scontent.fsgn23-1.fna&_nc_gid=afqlQWPGOtGDEdiKJx9j9w&_nc_ss=7a3a8&oh=00_Af0LS0dCXFEbUG7bqYFFLntnSxzQYbxCTNPsCVhesRxYEw&oe=69D4075B" width="450px" height="230px">
+        <p>Tất cả đã góp phần tạo nên một 12.1 đầy kỷ luật, thân thiện và tràn đầy quyết tâm cho chặng đường cuối cấp.</p>
+    </div>
+</section>
+
+<section id="memory">
+    <div class="box">
+        <h3>📸 Kỷ niệm</h3>
+        <p> Không chỉ nổi bật trong học tập, lớp 12.1 còn ghi dấu ấn mạnh mẽ qua các hoạt động phong trào của trường. Với tinh thần đồng đội và quyết tâm cao độ, lớp đã xuất sắc giành chức vô địch giải bóng đá cấp trường, khẳng định sức trẻ và bản lĩnh tập thể.</p>
+        <img src="https://scontent.fsgn23-1.fna.fbcdn.net/v/t39.30808-6/662620815_831854253283033_4736455041961361760_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGFzlizk_41bf2s7vN24ESbYp4O85iUOu9ing7zmJQ673pgxEV_58bJ38bd4wVqsWab4Pe4JRWf2aGnPO6m2JbR&_nc_ohc=8jbcBMZNTLIQ7kNvwEMkeIW&_nc_oc=AdrZgqHXO_8VkIDcdR6LGoIxyDF8OPMTRwdHI4A_qnNu8rDCK5wDjrv3ufWak3tUbw4w0WY3vP7uA_MiWvDtxQd-&_nc_zt=23&_nc_ht=scontent.fsgn23-1.fna&_nc_gid=qYoMKVTRuQbh-O9Qpd5pbA&_nc_ss=7a3a8&oh=00_Af2_nbOQO7b8Hj8BW0VytX5oti6GY177DL-6u6z0Kt6uZQ&oe=69D3F81B" width="300px" height="170px">
+        <p> Bên cạnh đó, 12.1 còn đạt giải Ba văn nghệ chào mừng ngày 20/11, để lại nhiều cảm xúc đẹp trong lòng thầy cô và học sinh toàn trường.</p>
+        <img src="https://scontent.fsgn23-1.fna.fbcdn.net/v/t39.30808-6/662282404_831854179949707_3193956402212579833_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeETteJcGAH9bq7H31hbAJBAdWAg9RF3-7l1YCD1EXf7uTGSitRjzDPF8RWnoBSAPsVvyP7sVzXOvoDM7JLRvWDl&_nc_ohc=GUiWa5rU1rEQ7kNvwHKKCJZ&_nc_oc=Adq3AwRrg0goX4rCAZdh6Jc13UnCXVvQxpY546GrY3gDte6JgcMHc8B59F6eDUczQ0dc4lUJ8F8tpcWHOCl7H03d&_nc_zt=23&_nc_ht=scontent.fsgn23-1.fna&_nc_gid=KmY4YbrvVTspqJ79CX5o4A&_nc_ss=7a3a8&oh=00_Af1FSuQdFOicZHk1z_TUrg6PFzCpe5f2adsjMj9-8m4e1Q&oe=69D406B9" width="300px" height="170px">
+        <p> Đặc biệt, màn trình diễn ấn tượng tại cuộc thi “Bước nhảy đầu năm” đã giúp lớp vinh dự giành giải Nhất, minh chứng cho sự năng động, sáng tạo và nhiệt huyết không giới hạn của tập thể 12.1.</p>
+    </div>
+</section>
+
+<section id="phancong">
+    <div class="box">
+        <h3>📋 Phân công công việc</h3>
+        <p>
+            <a href="bangphancong.html" target="_blank"
+                   style="color:#7A3E00; font-weight:bold; text-decoration:underline;">
+                    Xem bảng phân công công việc thực hiện web báo tường<br>
+            </a>
+        </p>
+    </div>
+</section>
+
+<section id="extra">
+    <div class="bottom">
+        <div class="box">
+            <h3>🎒 Ký ức thanh xuân</h3>
+            <p>Rồi một ngày nào đó, khi thời gian khẽ khàng trôi qua, những buổi học tưởng chừng bình thường ấy sẽ trở thành kỷ niệm không thể quên. Những tiếng cười trong lớp, những giờ sinh hoạt rộn ràng, những lần cùng nhau cố gắng và cả những khoảnh khắc chưa kịp nói lời tạm biệt… tất cả đã dệt nên một thanh xuân rất đẹp mang tên 12.1. Dẫu mai này mỗi người một hướng đi, nhưng ký ức về những năm tháng bên nhau sẽ luôn ở lại, dịu dàng, thân thương và đầy lưu luyến trong tim mỗi chúng ta.</p>
+        </div>
+
+        <div class="box">
+            <video controls width="100%">
+                <source src="Download.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 | 12.1 - Báo Tường Điện Tử
+</footer>
+
+<!-- JS -->
+<script>
+function showSection(id, el) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(sec => sec.style.display = "none");
+
+    document.getElementById(id).style.display = "block";
+
+    let links = document.querySelectorAll(".navbar a");
+    links.forEach(link => link.classList.remove("active"));
+
+    el.classList.add("active");
+}
+</script>
+
+</body>
+</html>
